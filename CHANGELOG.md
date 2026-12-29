@@ -2,6 +2,14 @@
 
 One heading per published version, newest first. The gate refuses a version with no entry here.
 
+## 1.1.1 (12-28-2026)
+- Fixed: `.env` is no longer loaded into the commands devkick starts. A `NODE_ENV=production` in it left the dev packages out of the install, and its values beat your dev server's own files.
+
+## 1.1.0 (12-28-2026)
+- Fixed: when a step fails, devkick names it at the end and exits with code 1, instead of saying it is complete.
+- Added: `compose.yaml`, `compose.yml` and `docker-compose.yaml` are found, not only `docker-compose.yml`.
+- Changed: runs `docker compose`, or `docker-compose` where the plugin is missing.
+
 ## 1.0.10
 - `repository` in package.json points to the public source, github.com/TheRiseCollection/devkick, so npm links to it.
 
