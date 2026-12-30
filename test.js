@@ -35,4 +35,5 @@ assert.doesNotMatch(bad.stdout, /DevKick complete/);
 const old = start('[ "$1" != compose ] && echo ok');   // no compose plugin
 assert.match(old.calls, /^docker-compose up -d$/m);
 assert.strictEqual(old.status, 0);
+assert.strictEqual(spawnSync(process.execPath, [`${__dirname}/bin/index.js`, '--version'], { encoding: 'utf8' }).stdout.trim(), require('./package.json').version);
 console.log('devkick: ok');

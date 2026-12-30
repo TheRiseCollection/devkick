@@ -1,6 +1,6 @@
 {
   "name": "devkick",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Kickstart your Docker, web and Python projects: an interactive CLI that asks before it runs anything.",
   "main": "src/devkick.js",
   "bin": {
