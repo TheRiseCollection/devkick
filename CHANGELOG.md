@@ -2,6 +2,10 @@
 
 One heading per published version, newest first. The gate refuses a version with no entry here.
 
+## 1.1.2 (12-29-2026)
+- Added: `devkick --version`.
+- Added: the LICENSE file.
+
 ## 1.1.1 (12-28-2026)
 - Fixed: `.env` is no longer loaded into the commands devkick starts. A `NODE_ENV=production` in it left the dev packages out of the install, and its values beat your dev server's own files.
 

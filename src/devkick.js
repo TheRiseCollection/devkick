@@ -33,6 +33,7 @@ const fail = (what) => {
 const runStep = (cmd) => {
   if (!runCommand(cmd)) fail(`${cmd} failed`);
 };
+program.version(require("../package.json").version);
 // Main CLI command
 program
   .command("start")
